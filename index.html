@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>CETPRO San Francisco</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root{
+            --azul:#0f4c81;
+            --celeste:#1fa2ff;
+            --verde:#2ecc71;
+            --naranja:#ff9f1c;
+            --morado:#6c5ce7;
+            --fondo:#f4f7fb;
+        }
+        *{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;}
+        body{background:var(--fondo);color:#333;}
+        header{
+            background:linear-gradient(120deg,rgba(31,162,255,.9),rgba(108,92,231,.9)),url('https://images.unsplash.com/photo-1523050854058-8df90110c9f1');
+            background-size:cover;background-position:center;color:#fff;
+            padding:70px 10%;
+        }
+        nav{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;}
+        nav h1{font-size:32px;font-weight:800;letter-spacing:1px;}
+        nav ul{list-style:none;display:flex;gap:25px;}
+        nav ul li a{color:white;text-decoration:none;font-weight:500;}
+        .hero{margin-top:45px;max-width:700px;}
+        .hero h2{font-size:46px;margin-bottom:18px;}
+        .hero p{font-size:18px;line-height:1.7;}
+        section{padding:80px 10%;}
+        .section-title{text-align:center;margin-bottom:55px;}
+        .section-title h2{font-size:36px;font-weight:800;margin-bottom:10px;background:linear-gradient(90deg,var(--celeste),var(--morado));-webkit-background-clip:text;color:transparent;}
+        .section-title p{font-size:16px;color:#555;}
+
+        /* NOSOTROS */
+        .about{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center;}
+        .about img{width:100%;border-radius:25px;box-shadow:0 15px 35px rgba(0,0,0,.25);}
+        .about p{line-height:1.9;font-size:15px;}
+        .mv{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:25px;margin-top:30px;}
+        .mv-box{background:white;border-radius:22px;padding:30px;text-align:center;box-shadow:0 12px 25px rgba(0,0,0,.12);}
+        .mv-box h3{margin-bottom:10px;color:var(--azul);}
+
+        /* CARRERAS */
+        .careers{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:35px;}
+        .career-card{background:white;border-radius:25px;overflow:hidden;box-shadow:0 12px 30px rgba(0,0,0,.15);transition:.3s;}
+        .career-card:hover{transform:translateY(-10px);}
+        .career-card img{width:100%;height:210px;object-fit:cover;}
+        .career-card div{padding:28px;}
+        .career-card h3{margin-bottom:10px;color:var(--celeste);}
+        .career-card span{display:inline-block;background:var(--verde);color:white;padding:6px 12px;border-radius:20px;font-size:12px;margin-top:10px;}
+
+        /* MODALIDADES */
+        .modalidades{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:30px;}
+        .box{padding:40px;border-radius:30px;color:white;text-align:center;box-shadow:0 15px 35px rgba(0,0,0,.2);}
+        .presencial{background:linear-gradient(135deg,var(--celeste),var(--azul));}
+        .semi{background:linear-gradient(135deg,var(--naranja),#ff6f00);}
+        .virtual{background:linear-gradient(135deg,var(--morado),#341f97);}
+        .box h3{margin-bottom:10px;font-size:22px;}
+
+        /* HORARIOS */
+        .horarios table{width:100%;border-collapse:collapse;background:white;border-radius:25px;overflow:hidden;box-shadow:0 12px 30px rgba(0,0,0,.15);}
+        .horarios th,.horarios td{padding:18px;text-align:center;font-size:14px;}
+        .horarios th{background:linear-gradient(90deg,var(--celeste),var(--morado));color:white;}
+
+        /* GALERIA */
+        .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:25px;}
+        .gallery img{width:100%;border-radius:25px;box-shadow:0 12px 25px rgba(0,0,0,.25);transition:.3s;}
+        .gallery img:hover{transform:scale(1.05);}
+
+        footer{background:linear-gradient(90deg,var(--azul),var(--morado));color:white;text-align:center;padding:30px;font-size:14px;}
+        @media(max-width:900px){.about{grid-template-columns:1fr;}}
+    </style>
+</head>
+<body>
+<header>
+    <nav>
+        <h1>CETPRO San Francisco</h1>
+        <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#nosotros">Nosotros</a></li>
+            <li><a href="#carreras">Carreras</a></li>
+            <li><a href="#modalidades">Modalidades</a></li>
+            <li><a href="#horarios">Horarios</a></li>
+            <li><a href="#galeria">Galería</a></li>
+        </ul>
+    </nav>
+    <div class="hero" id="inicio">
+        <h2>Carreras Técnicas – Aprende a tu Manera</h2>
+        <p>Inscríbete hoy y accede a una formación técnica productiva con alta empleabilidad, horarios flexibles y docentes especializados.</p>
+        <div style="margin-top:30px;display:flex;flex-wrap:wrap;gap:25px;align-items:center;">
+            <div style="background:rgba(255,255,255,0.15);backdrop-filter:blur(6px);padding:25px;border-radius:20px;max-width:420px;">
+                <h3 style="font-size:26px;margin-bottom:10px;">🎓 ¡Beneficio Especial!</h3>
+                <p style="font-size:16px;line-height:1.6;">Obtén <strong>100% de descuento en inscripción</strong> y facilidades en tu primera matrícula. No pierdas la oportunidad de estudiar una carrera técnica con futuro.</p>
+                <div style="margin-top:15px;background:#ff9f1c;color:#000;font-weight:700;padding:12px 18px;border-radius:12px;display:inline-block;">Cierre de inscripciones: <br><span style="font-size:22px;">31 de Diciembre</span></div>
+            </div>
+            <img src="https://images.unsplash.com/photo-1529070538774-1843cb3265df" style="width:320px;border-radius:20px;box-shadow:0 15px 35px rgba(0,0,0,.35);">
+        </div>
+    </div>
+</header>
+
+<section id="nosotros">
+    <div class="section-title"><h2>Sobre Nosotros</h2><p>Compromiso, calidad y formación para el trabajo</p></div>
+    <div class="about">
+        <div>
+            <p>El CETPRO San Francisco brinda formación técnica productiva orientada al trabajo y al emprendimiento. Nuestros programas están diseñados para desarrollar habilidades prácticas, fomentar el autoempleo y facilitar la inserción laboral de nuestros estudiantes.</p>
+            <div class="mv">
+                <div class="mv-box"><h3>Misión</h3><p>Formar técnicos competentes con valores y responsabilidad social.</p></div>
+                <div class="mv-box"><h3>Visión</h3><p>Ser referente regional en educación técnico productiva.</p></div>
+                <div class="mv-box"><h3>Valores</h3><p>Respeto, responsabilidad, innovación y trabajo en equipo.</p></div>
+            </div>
+        </div>
+        <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644">
+    </div>
+</section>
+
+<section id="carreras">
+    <div class="section-title"><h2>Carreras Técnicas</h2><p>Certificación modular y enfoque práctico</p></div>
+    <div class="careers">
+        <div class="career-card"><img src="https://images.unsplash.com/photo-1518770660439-4636190af475"><div><h3>Computación e Informática</h3><p>Ofimática, diseño digital, redes y soporte técnico.</p><span>Alta Demanda</span></div></div>
+        <div class="career-card"><img src="https://images.unsplash.com/photo-1503341455253-b2e723bb3dbb"><div><h3>Confección Textil</h3><p>Diseño, patronaje y confección de prendas.</p><span>Emprendimiento</span></div></div>
+        <div class="career-card"><img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837"><div><h3>Electricidad</h3><p>Instalaciones eléctricas domiciliarias e industriales.</p><span>Inserción Laboral</span></div></div>
+        <div class="career-card"><img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d"><div><h3>Gastronomía</h3><p>Cocina nacional e internacional.</p><span>Taller Práctico</span></div></div>
+        <div class="career-card"><img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9"><div><h3>Cosmetología</h3><p>Cuidado personal, estética facial y corporal, maquillaje profesional.</p><span>Alta Demanda</span></div></div>
+        <div class="career-card"><img src="https://images.unsplash.com/photo-1581090700227-1e37b190418e"><div><h3>Maquinaria Pesada</h3><p>Operación y mantenimiento básico de maquinaria pesada.</p><span>Campo Industrial</span></div></div>
+        <div class="career-card"><img src="https://images.unsplash.com/photo-1588854337221-4cf9fa96059c"><div><h3>Carpintería</h3><p>Fabricación de muebles y estructuras de madera.</p><span>Trabajo Independiente</span></div></div>
+        <div class="career-card"><img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40"><div><h3>Administración de Negocios</h3><p>Gestión empresarial, contabilidad básica y emprendimiento.</p><span>Gestión Empresarial</span></div></div>
+        <div class="career-card"><img src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b"><div><h3>Bartender y Coctelería</h3><p>Preparación profesional de cócteles clásicos y modernos, atención al cliente y servicio de bar.</p><span>Servicios Turísticos</span></div></div>
+        <div class="career-card"><img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9"><div><h3>Cosmetología</h3><p>Estética integral, cuidado facial y corporal, maquillaje profesional y belleza personal.</p><span>Alta Demanda</span></div></div>
+        <div class="career-card"><img src="https://images.unsplash.com/photo-1581090700227-1e37b190418e"><div><h3>Maquinaria Pesada</h3><p>Operación segura y mantenimiento básico de maquinaria pesada para obras y minería.</p><span>Sector Industrial</span></div></div>
+        <div class="career-card"><img src="https://images.unsplash.com/photo-1588854337221-4cf9fa96059c"><div><h3>Carpintería</h3><p>Diseño y fabricación de muebles, estructuras y acabados en madera.</p><span>Trabajo Independiente</span></div></div>
+        <div class="career-card"><img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40"><div><h3>Administración de Negocios</h3><p>Gestión empresarial, contabilidad básica, marketing y emprendimiento.</p><span>Gestión Empresarial</span></div></div>
+    </div>
+    </div>
+</section>
+
+<section id="modalidades">
+    <div class="section-title"><h2>Modalidades</h2><p>Estudia según tu disponibilidad</p></div>
+    <div class="modalidades">
+        <div class="box presencial"><h3>Presencial</h3><p>Clases prácticas en talleres equipados.</p></div>
+        <div class="box semi"><h3>Semipresencial</h3><p>Flexibilidad entre virtual y presencial.</p></div>
+        <div class="box virtual"><h3>Virtual</h3><p>Aprende desde casa con acompañamiento.</p></div>
+    </div>
+</section>
+
+<section id="horarios" class="horarios">
+    <div class="section-title"><h2>Horarios</h2><p>Turnos accesibles para todos</p></div>
+    <table>
+        <tr><th>Turno</th><th>Días</th><th>Horario</th></tr>
+        <tr><td>Mañana</td><td>Lunes a Viernes</td><td>8:00 am – 12:00 pm</td></tr>
+        <tr><td>Tarde</td><td>Lunes a Viernes</td><td>1:00 pm – 5:00 pm</td></tr>
+        <tr><td>Noche</td><td>Lunes a Viernes</td><td>6:00 pm – 9:30 pm</td></tr>
+    </table>
+</section>
+
+<section id="galeria">
+    <div class="section-title"><h2>Galería</h2><p>Actividades y talleres</p></div>
+    <div class="gallery">
+        <img src="https://images.unsplash.com/photo-1588075592446-8d64e9c1a7a4">
+        <img src="https://images.unsplash.com/photo-1513258496099-48168024aec0">
+        <img src="https://images.unsplash.com/photo-1517048676732-d65bc937f952">
+        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f">
+    </div>
+</section>
+
+<footer>
+    <p>© 2025 CETPRO San Francisco | Educación Técnico Productiva</p>
+</footer>
+</body>
+</html>
